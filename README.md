@@ -1,34 +1,16 @@
-# \# codeforces-dsa-solutions
+# codeforces-dsa-solutions
 
-# 
+Accepted C++ solutions from **Codeforces — ICPC Assiut University Training (Newcomers)**, maintained by Mishthi Jain.
 
-# Accepted C++ solutions from \*\*Codeforces — ICPC Assiut University Training (Newcomers)\*\*, maintained by Mishthi Jain.
+## Repository Structure
 
-# 
-
-# \## Repository Structure
-
-# 
-
-# ```text
-
-# codeforces-dsa-solutions/
-
-# ├── assiut-sheet-1/
-
-# │   ├── I\_max\_of\_two.cpp
-
-# │   ├── K\_max\_and\_min.cpp
-
-# │   └── P\_first\_digit.cpp
-
-# └── assiut-sheet-2/
-
-# &#x20;   ├── E\_max.cpp
-
-# &#x20;   ├── H\_one\_prime.cpp
-
-# &#x20;   └── I\_palindrome.cpp
-
-# ```
-
+```text
+codeforces-dsa-solutions/
+├── assiut-sheet-1/
+│   ├── I_max_of_two.cpp
+│   ├── K_max_and_min.cpp
+│   └── P_first_digit.cpp
+└── assiut-sheet-2/
+    ├── E_max.cpp
+    ├── H_one_prime.cpp
+    └── I_palindrome.cpp
